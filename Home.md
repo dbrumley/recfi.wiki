@@ -8,6 +8,8 @@ As of now the hardened code aborts when called from an unhardened function (such
 
 We need to find a way to determine if the caller is an external or internal call, if it's a valid external call, we can skip the abort.
 
++ Maintain state, disable all checks if execution starts in shared library (non-hardened function).
+
 ## Interesting Ideas or Papers (Subject to further inquiry)
 
 + store a function table, mapping ranges, and verify if the caller address is one of the functions in the table, we could use the symbol tables of the libraries for this, requires that the libraries have symbol tables.
