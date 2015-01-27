@@ -9,6 +9,7 @@ As of now the hardened code aborts when called from an unhardened function (such
 We need to find a way to determine if the caller is an external or internal call, if it's a valid external call, we can skip the abort.
 
 + Maintain state, disable all checks if execution starts in shared library (non-hardened function).
++ Function pointers, it may be possible to differentiate function pointers in LLVM.
 
 ## Interesting Ideas or Papers (Subject to further inquiry)
 
