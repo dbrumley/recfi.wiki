@@ -16,3 +16,7 @@ We need to find a way to determine if the caller is an external or internal call
 + store a function table, mapping ranges, and verify if the caller address is one of the functions in the table, we could use the symbol tables of the libraries for this, requires that the libraries have symbol tables.
 + https://www.trust.cased.de/fileadmin/user_upload/Group_TRUST/PubsPDF/rop-against-cfi.pdf The section about COTS CFI implementations, specifically the use of "springboard" sections for lib calls.
 + MoCFI disables the check when its from an external source, need to investigate how, https://www.informatik.tu-darmstadt.de/fileadmin/user_upload/Group_TRUST/PubsPDF/MoCFI-NDSS-2012.pdf (search term "function prologues")
+
+## Open Issues
+
++ longjmp
