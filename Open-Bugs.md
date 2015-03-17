@@ -16,3 +16,4 @@ Need to investigate architecture problems (64 vs 32).
 
 Changing the compile flags to use softfpu or an older FPU set.
 
+## Stat Segfault
