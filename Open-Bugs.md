@@ -4,4 +4,4 @@ Some binaries crash with Memory Exhausted. GDB revealed that the NEON instructio
 
 ### Possible fix
 
-Changing the compile flags to use softfpu.
+Changing the compile flags to use softfpu or an older FPU set.
