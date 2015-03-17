@@ -4,11 +4,11 @@ Some binaries crash with Memory Exhausted. GDB revealed that the NEON instructio
 
 The exact cause is this:
 
-./lib/stdint.h:539:20: note: expanded from macro 'SIZE_MAX'
-# define SIZE_MAX  _STDINT_MAX (0, 64, 0ul)
-                   ^~~~~~~~~~~~~~~~~~~~~~~~
-./lib/stdint.h:131:21: note: expanded from macro '_STDINT_MAX'
-     ((((zero) + 1) << ((bits) ? (bits) - 1 - (signed) : 0)) - 1) * 2 + 1)
+`./lib/stdint.h:539:20: note: expanded from macro 'SIZE_MAX'`
+`# define SIZE_MAX  _STDINT_MAX (0, 64, 0ul)`
+                   `^~~~~~~~~~~~~~~~~~~~~~~~`
+`./lib/stdint.h:131:21: note: expanded from macro '_STDINT_MAX'`
+     `((((zero) + 1) << ((bits) ? (bits) - 1 - (signed) : 0)) - 1) * 2 + 1)`
 
 Need to investigate architecture problems (64 vs 32).
 
