@@ -20,10 +20,10 @@ Using a 32bit VM or manually fixing generated Makefile.
 
 NULL pointers as function arguments, fixed.
 
-### Infinite Loop
+## Infinite Loop
 
 Passing function pointers as struct members (or mutating them in other ways) causes a wrapper to not get created.
 
-## Possible Fix
+### Possible Fix
 
 Find all pointers to internal functions that are assigned to Locations (variables, structs and arrays) that might get passed to external functions.
