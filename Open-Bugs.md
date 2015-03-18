@@ -14,6 +14,10 @@ Need to investigate architecture problems (64 vs 32).
 
 ### Possible fix
 
-Changing the compile flags to use softfpu or an older FPU set.
+Using a 32bit VM or manually fixing generated Makefile.
 
 ## Stat Segfault
+
+NULL pointers as function arguments, fixed.
+
+### Infinite Loop
