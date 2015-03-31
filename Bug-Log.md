@@ -27,3 +27,5 @@ Passing function pointers as struct members (or mutating them in other ways) cau
 ### Possible Fix
 
 Find all pointers to internal functions that are assigned to Locations (variables, structs and arrays) that might get passed to external functions.
+
+## Double Function pointers (AliasAnalysis)
