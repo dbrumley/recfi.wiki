@@ -1,3 +1,7 @@
+## External function pointers
+
+Pointers to external functions passed around, leading to checks at call sites.
+
 ## Memory Exhausted (Fixed)
 
 Some binaries crash with Memory Exhausted. GDB revealed that the NEON instructions might be the problem, they seem to load the wrong value for SIZE_MAX into the float registers.
